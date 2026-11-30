@@ -109,6 +109,10 @@ and `tool/configure_native.dart` applies everything ANUM changes, idempotently:
 
 To regenerate (for example after a Flutter template change), delete the folders, run the two commands above, and commit the result. `test/configure_native_test.dart` fails when a committed file differs from what the tool would write, so hand edits to these files belong in the tool. Build outputs, `local.properties`, Gradle wrapper binaries, generated plugin registrants, keystores, `key.properties`, `google-services.json` and `GoogleService-Info.plist` are gitignored.
 
+## iPhone simulator on the owner's Mac
+
+All development on the owner's Mac stays on the external drive (`/Volumes/DevSSD`). `scripts/mac/ios-simulator.sh` runs the app in the iPhone simulator from the repository copy on that drive: it refuses a checkout or Flutter SDK outside the drive, points the pub, CocoaPods, Gradle and Xcode DerivedData caches at `/Volumes/DevSSD/.cache/anum`, boots an iPhone simulator and runs a debug build against `ANUM_API_URL` (default `http://127.0.0.1:8000/`). Install Flutter 3.47.9 at `/Volumes/DevSSD/tools/flutter` first; the script prints the command. Xcode itself and the simulator devices stay on the system disk, where macOS keeps them. The DerivedData location is a global Xcode setting.
+
 ## Developer mode
 
 `lib/features/developer/` implements [Developer mode](developer-mode.md) over the same `/api/v1/developer` routes as the web:
