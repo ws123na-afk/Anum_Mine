@@ -12,12 +12,12 @@ description = "ANUM FastAPI backend foundation"
 requires-python = ">=3.11"
 dependencies = [
   "alembic==1.20.1",
-  "boto3==1.44.9",
+  "boto3==1.44.13",
   "cryptography==50.0.2",
   "defusedxml==0.7.1",
   "dnspython==2.9.2",
   "fastapi==0.165.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "nats-py==2.17.0",
   "opentelemetry-api==1.45.2",
   "opentelemetry-exporter-otlp-proto-http==1.45.2",
@@ -28,14 +28,14 @@ dependencies = [
   "psycopg[binary]==3.3.9",
   "pydantic-settings==2.16.3",
   "pdfminer.six==20260107",
-  "pypdf==7.1.1",
+  "pypdf==7.2.0",
   "Pillow==13.0.0",
   "PyJWT[crypto]==2.15.1",
-  "redis==8.1.0",
+  "redis==8.2.0",
   "sentry-sdk==2.75.0",
   "sqlalchemy==2.1.9",
   "starlette==1.10.0",
-  "temporalio==1.36.1",
+  "temporalio==1.37.0",
   "uvicorn[standard]==0.54.0"
 ]
 
@@ -45,7 +45,7 @@ browser = [
   "playwright==1.65.2"
 ]
 test = [
-  "moto[s3]==5.2.5",
+  "moto[s3]==5.2.6",
   "pytest==9.2.0"
 ]
 
