@@ -22,11 +22,11 @@ dependencies:
   flutter_secure_storage: ^11.2.0
   # 13 builds with android.builtInKotlin=false (android_file_picker applies the
   # Kotlin plugin itself); re-check before a bump. See docs/mobile.md, Dependencies.
-  file_picker: 13.3.2
+  file_picker: 13.4.1
   speech_to_text: ^7.4.0
   flutter_tts: ^4.2.5
   permission_handler: ^13.0.1
-  flutter_appauth: 13.0.0
+  flutter_appauth: 13.1.0
   # Opens pull request and run links in the browser (Developer screen).
   # url_launcher_android is held at 6.3.29, the last Java release: 6.3.30+
   # keep Kotlin sources and rely on AGP 9 built-in Kotlin (docs/mobile.md, Dependencies).
@@ -43,7 +43,7 @@ dependencies:
   # Android plugin is Java plus one Kotlin file and applies kotlin-android itself
   # while android.builtInKotlin=false (checked in its android/build.gradle, the
   # AGP 9 note in CLAUDE.md); a major bump needs that check again.
-  flutter_webrtc: 1.6.3
+  flutter_webrtc: 1.7.0
   # App lock (docs/mobile.md#app-lock): the system biometric or screen-lock
   # prompt. local_auth_android is held at 2.0.7, the last release written in
   # Java: 2.0.8+ are Kotlin and 2.0.9+ declare only com.android.library, so
